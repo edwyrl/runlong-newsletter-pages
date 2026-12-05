@@ -1,0 +1,7 @@
+{
+  "repo": "edwyrl/runlong-newsletter-pages",
+  "internal": [],
+  "check": { "workflow": "check.yml", "job": "check" },
+  "ship": { "workflow": "deploy-pages.yml" },
+  "review": { "points": "AGENTS.md" }
+}
