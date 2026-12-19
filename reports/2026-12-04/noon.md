@@ -30,7 +30,7 @@
 <h3>2.3 据报道OpenAI下调最新一轮融资目标估值至1.25万亿美元</h3>
 <ul>
 <li><strong>事件</strong>：据报道，OpenAI 已将最新一轮融资的目标估值下调至1.25万亿美元，同时降低了融资目标。</li>
-<li><strong>新增信息</strong>：报道引述 Axios 相关信息；OpenAI CFO Sarah Friar 公开表示投资者最关注&quot;信任&quot;及&quot;庞大消费者群体的商业变现&quot;问题，并称 OpenAI 今年尚无上市计划。</li>
+<li><strong>新增信息</strong>：报道引述 Axios 相关信息；OpenAI CFO Sarah Friar 公开表示投资者最关注&quot;信任&quot;及&quot;庞大消费者群体的商业变现&quot;问题。另据该报道背景，OpenAI 今年尚无上市计划。</li>
 <li><strong>一阶产业链影响</strong>：若头部AI公司估值中枢下移，则一级市场AI标的融资定价可能整体承压。</li>
 <li><strong>二阶产业链影响</strong>：如果一级市场融资条件收紧，则部分依赖外部融资支撑算力投入的AI公司资本开支可能受约束；属条件性推演。</li>
 <li><strong>核心公司映射</strong>：OpenAI（未上市）；报道提及 Anthropic 的 IPO 被视为观察行业市场状况的风向标（转述表述）。</li>
