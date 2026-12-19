@@ -57,8 +57,8 @@
 </ul>
 <h3>6. 三星 PCIe Gen6 SSD 订单激增两到三倍</h3>
 <ul>
-<li><strong>事件</strong>：三星电子执行副总裁表示，全球 AI 基建规模远超预期，客户对 SSD 需求已连续 1—2 年大幅高于估计水平；受英伟达 Vera Rubin 平台提前量产拉动，三星支持 PCIe Gen6 的 SSD 订单规模较过去扩大两到三倍。</li>
-<li><strong>新增信息</strong>：英伟达 Vera Rubin 平台提前量产（企业高管表态）；SSD 需求连续 1—2 年高于估计。</li>
+<li><strong>事件</strong>：三星电子执行副总裁表示，全球 AI 基建规模远超预期，客户对 SSD 需求已连续 1—2 年大幅高于估计水平；三星为英伟达 Vera Rubin 平台配套的第六代固态硬盘（PCIe Gen6 SSD）已较内部预期提前投入量产，支持 PCIe Gen6 的 SSD 订单规模较过去扩大两到三倍。</li>
+<li><strong>新增信息</strong>：三星为英伟达 Vera Rubin 平台配套的第六代固态硬盘较内部预期提前投入量产（企业高管现场表态）；SSD 需求连续 1—2 年高于估计。</li>
 <li><strong>直接影响</strong>：若订单转化为实际出货，则三星存储业务景气度提升；该说法来自公司高管在学术会议上的表述。</li>
 <li><strong>一阶产业链影响</strong>：在高性能 SSD 需求扩张后，若 NAND 供给相对刚性，则存储器价格与上游 NAND 颗粒需求可能受益。</li>
 <li><strong>二阶产业链影响</strong>：在存储紧缺延续后，服务器、AI 服务器整机厂商的存储采购成本可能上升。</li>
